@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "repository": "Delitants/samsung-scx4200-arm64-driver",
+  "baseline": "62e4066fb69aac4c677046f1ce81829c153acad7",
+  "public_docs": [],
+  "public_data": [],
+  "release_assets": [
+    "samsung-scx4200-arm64-driver-*.zip",
+    "samsung-scx4200-arm64-driver-*.tar.gz",
+    "SHA256SUMS"
+  ]
+}
